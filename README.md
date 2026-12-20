@@ -1,4 +1,4 @@
-# Aellay
+# Allay
 
 I have constructed a personal assistant incorporating a 2.8’’ display, microphone, sound system (with volume control), audio socket and SD card – as well as two infra-red transmitters at the corners. It sits on my desk and ‘wakes up’ to respond to my queries (voice output), record voice notes, provide flash cards and mathematical equations to help with learning and also act as an infra-red control for my living area. Headphones can also be connected to use for private late night work.
 
